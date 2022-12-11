@@ -1,4 +1,4 @@
-# Home
+
 > 
  The Bank Of Api SDK is an Open Source project that provides Software Development Kit (SDK) to build project over NatWest Bank Of API.
 > 
