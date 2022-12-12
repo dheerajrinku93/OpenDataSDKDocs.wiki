@@ -9,7 +9,7 @@
 - It allows developers to build more optimize, readable applications.
 
 # Overview
-1. Why use BankOfApiSDK?
+1. Why use [BankOfApiSDK](https://github.com/dheerajrinku93/OpenDataSDK/blob/main/README.md#Why-BankOfApiSDK)?
 
 # Roadmap
 
